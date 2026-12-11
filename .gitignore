@@ -5,3 +5,8 @@ build/
 .env.local
 .DS_Store
 *.tsbuildinfo
+
+# Pendo build tracking: the private build manifest and the generated build ID module
+# are created fresh by `pendo build create` before every build.
+web/.pendo-build/
+web/src/pendo-build.js
